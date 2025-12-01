@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <a href="#" onclick="downloadFile()">Download Newsletter</a>
+    <a href="./newsletter.php" id="download" download></a>
+
+
+    <script>
+        var downloadLink = document.getElementById("download");
+function downloadFile() {
+    fetch("download-limit.php")
+        .then(response => response.text())
+        .then(data => {
+            if (data === "ALLOW") {
+                downloadLink.click(); // download the file
+            } else {
+                alert("You reached your 3 downloads limit for today.");
+            }
+        });
+}
+</script>
+
+</body>
+</html>

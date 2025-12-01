@@ -1,0 +1,91 @@
+/* Page background */
+body {
+    background: #f2f2f2;
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+}
+
+/* Main card */
+.card {
+    width: 90%;
+    max-width: 420px;
+    background: #ffffff;
+    margin: 40px auto;
+    padding: 25px;
+    border-radius: 18px;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+    text-align: center;
+}
+
+/* Profile image */
+.card img {
+    width: 130px;
+    height: 130px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 15px;
+}
+
+/* Name */
+.card h2 {
+    margin: 0;
+    font-size: 22px;
+    font-weight: 600;
+    color: #111;
+}
+
+/* Role / description */
+.card p.role {
+    margin-top: 5px;
+    font-size: 15px;
+    color: #666;
+}
+
+/* Container for stats */
+.stats {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 25px;
+    background: #f7f7f7;
+    padding: 15px;
+    border-radius: 12px;
+}
+
+/* Each stat block */
+.stats div {
+    flex: 1;
+}
+
+/* Number */
+.stats div h3 {
+    font-size: 20px;
+    margin: 0;
+    color: #000;
+    font-weight: 600;
+}
+
+/* Label */
+.stats div span {
+    font-size: 13px;
+    color: #777;
+}
+
+/* Follow button */
+.btn-follow {
+    display: block;
+    width: 100%;
+    background: #111;
+    color: #fff;
+    padding: 12px 0;
+    border-radius: 12px;
+    margin-top: 25px;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 500;
+    transition: 0.25s;
+}
+
+.btn-follow:hover {
+    opacity: 0.8;
+}

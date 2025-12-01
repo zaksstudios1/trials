@@ -1,0 +1,95 @@
+*{
+    margin: 0 !important;
+    padding: 0 !important;
+    list-style-type: none !important;
+    text-decoration: none !important;
+    
+    a{
+        color: black !important;
+    }
+}
+body{
+    font-size: 17px !important;
+    font-family: "poppins";
+    font-weight: 400 !important;
+}
+
+nav{
+   
+    // padding: 10px 50px 10px 50px !important;
+    position: fixed !important;
+    top: 0;
+    left: 0;
+    right: 0;
+
+
+    .logo{
+        color: rgb(4, 125, 127) !important;
+    }
+
+    .nav-menu {
+    li{
+        padding-top: 10px !important;
+        padding-bottom: 10px !important;
+
+        a:hover{
+           color: rgb(4, 125, 127) !important;
+        }
+    }
+    li:last-of-type{
+        background: rgb(4, 125, 127) !important;
+        border-radius: 40px !important;
+        a{
+            color: white !important;
+        }
+    }
+}
+    
+}
+.text-white{
+    color: white !important;
+}
+.text-center{
+    text-align: center !important;
+}
+
+.banner{
+    background-image: url("data:image/jpeg;base64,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");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    height:  700px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    h1{
+        text-transform: uppercase;
+    }
+    p{
+        font-family: montserrat;
+        line-height: 25px;
+        
+    }
+    button{
+        background: rgb(4, 125, 127) !important;
+        color: white !important;
+        border: none;
+        outline: none;
+    }
+
+    img{
+        width: 800px;
+    }
+    .col-lg-6:first-of-type{
+        margin-top: 100px !important;
+    }
+
+}
+.add-banner{
+    background: rgb(4, 125, 127) !important;
+
+    .col-lg-4:not(:last-of-type){
+        border-right: 2px solid white !important;
+    }
+}

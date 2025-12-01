@@ -1,0 +1,11 @@
+{
+    "name": "johnkingzaks/trials",
+    "authors": [
+        {
+            "name": "johnking zaks"
+        }
+    ],
+    "require": {
+        "phpmailer/phpmailer": "^7.0"
+    }
+}
